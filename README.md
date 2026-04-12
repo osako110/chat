@@ -196,14 +196,3 @@ This project demonstrates several important concepts in software development:
 - Load balancing and horizontal scaling
 
 
-## Feedback
-
-Your **feedback** and **suggestions** on this project are highly **appreciated**! If you have ideas for improvements or encounter any bug, **open a new issue** in the GitHub repository with the specific tag
-
-## Project background
-
-This project was created as a personal project after completing the large-scale distributed systems course of my computer science degree in Universitat Pompeu Fabra.
-
-I wanted to deep in my learning of this topics and gain more experience on building this type of systems.
-
-Thank you for taking the time to review this project!
